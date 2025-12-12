@@ -1,0 +1,211 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #e6f2ff 0%, #f9f9f9 100%);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    background: linear-gradient(90deg, #004d80, #007bb8);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffe082 !important;
+}
+
+/* --- HEADER PRINCIPAL --- */
+header {
+    background: url('../assets/kon-tiki-bg.jpg') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    position: relative;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 77, 102, 0.65);
+}
+
+header h1, header p {
+    position: relative;
+    z-index: 2;
+}
+
+header h1 {
+    font-size: 3em;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #d9f6ff;
+}
+
+/* --- SECCIONES --- */
+section {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    margin: 50px auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    max-width: 1100px;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+section h2 {
+    color: #004d66;
+    border-bottom: 3px solid #00a0dc;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* --- IMÁGENES --- */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* --- TABLAS --- */
+.table {
+    background-color: #fdfdfd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: #007bb8;
+    color: white;
+}
+
+.table th, .table td {
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* --- LISTAS (Bootstrap + personalización) --- */
+.list-group-item {
+    border: none;
+    background: #e6f7ff;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.list-group-item:hover {
+    background: #cdeeff;
+    transform: translateX(5px);
+}
+
+.list-group-item a {
+    color: #005999;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.list-group-item a:hover {
+    color: #00334d;
+    text-decoration: underline;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: linear-gradient(90deg, #004d80, #007bb8);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+    font-size: 0.95em;
+    letter-spacing: 0.5px;
+}
+
+/* --- EFECTOS DE TRANSICIÓN Y DETALLES --- */
+h3, h4 {
+    color: #006994;
+    margin-top: 25px;
+}
+
+p {
+    text-align: justify;
+}
+
+/* --- MEDIA QUERIES (Responsive) --- */
+@media (max-width: 768px) {
+    header {
+        padding: 60px 15px;
+    }
+
+    header h1 {
+        font-size: 2.2em;
+    }
+
+    section {
+        padding: 25px;
+    }
+
+    .table {
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 576px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    section h2 {
+        font-size: 1.4em;
+    }
+}
+
+.imagen-centrada {
+  display: block;
+  margin: 0 auto; /* Centra horizontalmente */
+}
+
+.imagen-uno {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%; /* Ajusta el tamaño según sea necesario */
+}
+
+.imagen-dos {
+    display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 43%; 
+}
+
+
